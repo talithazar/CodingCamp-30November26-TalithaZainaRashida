@@ -1,0 +1,63 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>To-Do Life Dashboard</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body id="dashboard-body">
+
+  <div id="greeting-widget">
+    <span id="greeting-text"></span>
+    <span id="time-display"></span>
+    <span id="date-display"></span>
+  </div>
+
+  <div id="focus-timer">
+    <h2 class="widget-header">Focus Timer</h2>
+    <span id="timer-display"></span>
+    <div id="timer-controls">
+      <button id="btn-start">Start</button>
+      <button id="btn-stop">Stop</button>
+      <button id="btn-reset">Reset</button>
+      <button id="btn-customize">Customize</button>
+    </div>
+    <div id="timer-custom-form">
+      <input id="custom-duration-input" type="number" min="1" max="999" />
+      <button id="btn-set-duration">Set</button>
+      <span id="timer-error" class="error-msg"></span>
+    </div>
+  </div>
+
+  <div id="todo-list">
+    <h2 class="widget-header">Today's To-Do List</h2>
+    <form id="add-task-form">
+      <input id="task-input" type="text" />
+      <button type="submit">Add</button>
+      <span id="task-error" class="error-msg"></span>
+    </form>
+    <ul id="task-list"></ul>
+  </div>
+
+  <div id="quick-links">
+    <h2 class="widget-header">Quick Links</h2>
+    <form id="add-link-form">
+      <input id="link-label-input" type="text" placeholder="Label" />
+      <input id="link-url-input" type="text" placeholder="https://..." />
+      <button type="submit">Add Link</button>
+      <span id="link-error" class="error-msg"></span>
+    </form>
+    <div id="links-container"></div>
+  </div>
+
+  <div id="background-manager">
+    <h2 class="widget-header">Background Manager</h2>
+    <input id="bg-color-picker" type="color" value="#1a1a2e" />
+    <input id="bg-file-input" type="file" accept="image/jpeg,image/png,image/webp,image/gif" />
+    <span id="bg-error" class="error-msg"></span>
+  </div>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>
